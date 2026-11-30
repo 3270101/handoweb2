@@ -6,8 +6,7 @@
 
 - [首頁](https://hando.tw/): 品牌、核心能力、系統畫面與聯絡表單
 - [完整功能](https://hando.tw/features/): 預約、車主與車輛 CRM、POS、庫存、員工與多店
-- [價格與導入](https://hando.tw/pricing/): 年繳訂閱、報價與導入評估方式
-- [常見問題](https://hando.tw/faq/): 費用、導入、資料轉移、預約整合與多店管理
+- [常見問題](https://hando.tw/faq/): 導入、資料轉移、預約整合與多店管理
 - [汽車美容管理系統選擇指南](https://hando.tw/guides/auto-detailing-management-system/): 中立、可執行的選型與導入清單
 - [關於 Hando](https://hando.tw/about/): 品牌、開發營運主體與聯絡方式
 - [詳細 AI 閱讀版](https://hando.tw/llms-full.txt): 完整品牌事實、功能與 FAQ
@@ -18,9 +17,9 @@
 - 開發營運：安騰創新生活科技有限公司
 - 統一編號：83575163
 - 適用對象：汽車美容、洗車、鍍膜、包膜、保養維修與相關門市
-- 費用模式：單店年繳訂閱制；當期優惠、硬體、多店與導入服務以正式報價為準
 - 品牌電子郵件：info@hando.tw
 - LINE 官方帳號：@hando.tw
+- Instagram：[@tw_hando](https://www.instagram.com/tw_hando/)
 
 Last updated: 2026-12-01
 
@@ -30,4 +29,3 @@ Last updated: 2026-12-01
 - [最新消息](https://hando.tw/news/)
 - [汽車美容 LINE 預約](https://hando.tw/guides/car-detailing-line-booking/)
 - [車主與車籍施工紀錄](https://hando.tw/guides/vehicle-owner-service-history/)
-- [首年與續年費用如何比較](https://hando.tw/pricing/#first-year-cost)
