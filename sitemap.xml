@@ -1,16 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://hando.tw/</loc><lastmod>2026-07-19</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://hando.tw/features/</loc><lastmod>2026-07-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://hando.tw/pricing/</loc><lastmod>2026-07-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hando.tw/features/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hando.tw/pricing/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://hando.tw/faq/</loc><lastmod>2026-07-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://hando.tw/guides/auto-detailing-management-system/</loc><lastmod>2026-07-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://hando.tw/about/</loc><lastmod>2026-07-19</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hando.tw/guides/auto-detailing-management-system/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://hando.tw/about/</loc><lastmod>2026-12-01</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hando.tw/privacy/</loc><lastmod>2026-07-19</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://hando.tw/personal-protection/</loc><lastmod>2026-07-19</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://hando.tw/information-security/</loc><lastmod>2026-07-19</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://hando.tw/articles/</loc><lastmod>2026-07-19</lastmod></url>
+  <url><loc>https://hando.tw/articles/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://hando.tw/news/</loc><lastmod>2026-07-19</lastmod></url>
   <url><loc>https://hando.tw/articles/auto-detailing-system-checklist/</loc><lastmod>2026-07-19</lastmod></url>
   <url><loc>https://hando.tw/news/hando-content-center-launch/</loc><lastmod>2026-07-19</lastmod></url>
+  <url><loc>https://hando.tw/guides/car-detailing-line-booking/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://hando.tw/guides/vehicle-owner-service-history/</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>

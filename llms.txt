@@ -22,4 +22,12 @@
 - 品牌電子郵件：info@hando.tw
 - LINE 官方帳號：@hando.tw
 
-Last updated: 2026-07-19
+Last updated: 2026-12-01
+
+## 門市實務與官方資料來源
+
+- [汽美專區](https://hando.tw/articles/)
+- [最新消息](https://hando.tw/news/)
+- [汽車美容 LINE 預約](https://hando.tw/guides/car-detailing-line-booking/)
+- [車主與車籍施工紀錄](https://hando.tw/guides/vehicle-owner-service-history/)
+- [首年與續年費用如何比較](https://hando.tw/pricing/#first-year-cost)

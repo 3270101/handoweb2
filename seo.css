@@ -56,3 +56,6 @@ article { max-width: 850px; }
   .grid { grid-template-columns: 1fr; }
   .hero { padding-top: 48px; }
 }
+
+/* Keep deep links visible below the sticky site navigation. */
+#first-year-cost, #car-pos { scroll-margin-block-start: 9rem; }
