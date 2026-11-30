@@ -1,0 +1,50 @@
+#hando-mobile-booking { display: none; }
+/* Official full-color PNG. Its quiet zone stays white over busy page content. */
+a[data-hando-line-brand],
+a[data-hando-line-brand]:hover {
+  width: 68px;
+  height: 68px;
+  min-width: 68px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #fff;
+  font-size: 0;
+  line-height: 0;
+  scale: none;
+  transform: none;
+  transition: none;
+  box-shadow: none;
+  right: max(2rem, env(safe-area-inset-right));
+  bottom: max(2rem, env(safe-area-inset-bottom));
+}
+.hando-line-brand-icon { display: block; width: auto; max-width: 100%; height: 44px; object-fit: contain; }
+a[data-hando-line-brand]:focus-visible { outline: 3px solid #172f4d; outline-offset: 2px; }
+@media (max-width: 767px) {
+  /* Leave the existing LINE control its own touch target on the right. */
+  #hando-mobile-booking:not([hidden]) {
+    position: fixed;
+    z-index: 35;
+    left: max(1rem, env(safe-area-inset-left));
+    right: calc(max(2rem, env(safe-area-inset-right)) + 5rem);
+    bottom: max(2rem, env(safe-area-inset-bottom));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3.5rem;
+    padding: .5rem 1rem;
+    border-radius: 999px;
+    background: #4f6278;
+    color: white;
+    font-size: var(--text-3xl, 1.875rem);
+    line-height: 1.2;
+    font-weight: 650;
+    box-shadow: 0 3px 14px #0f172a38;
+    text-decoration: none;
+  }
+  #hando-mobile-booking:focus-visible { outline: 3px solid #172f4d; outline-offset: 3px; }
+  body:has([role="dialog"], #mobile-navigation) #hando-mobile-booking { display: none; }
+  html:has(#contact:target) { scroll-behavior: auto; }
+}
+@media (max-width: 359px) {
+  #hando-mobile-booking:not([hidden]) { padding-inline: .25rem; }
+}
