@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-07-18T21:23:38.804Z",
+  "generatedAt": "2026-12-01T00:00:00+08:00",
   "articles": [
     {
       "schemaVersion": 1,
@@ -8,8 +8,8 @@
       "type": "article",
       "slug": "auto-detailing-system-checklist",
       "status": "published",
-      "title": "汽車美容店導入管理系統前，應先確認的 7 件事",
-      "summary": "從預約、會員車籍、工單、庫存到營運報表，整理汽車美容與鍍膜門市評估管理系統時應確認的重點。",
+      "title": "汽美店挑管理系統，展示時必問的 7 個問題",
+      "summary": "改了預約，晚班看得到嗎？同一位客人兩台車，紀錄會不會混在一起？用七個店裡真的會遇到的問題看展示。",
       "tags": [
         "汽車美容管理系統",
         "數位轉型",
@@ -17,9 +17,9 @@
       ],
       "author": "Hando 編輯團隊",
       "publishedAt": "2026-07-19",
-      "updatedAt": "2026-07-19",
-      "seoTitle": "汽車美容店導入管理系統前應確認的 7 件事｜Hando 神美",
-      "seoDescription": "汽車美容、鍍膜與洗車門市在導入管理系統前，應確認預約、會員車籍、工單、庫存、員工、報表與資料轉移等七項重點。",
+      "updatedAt": "2026-12-01",
+      "seoTitle": "汽美店挑管理系統，展示時必問的 7 個問題｜Hando 神美",
+      "seoDescription": "看汽車美容管理系統展示，不必從第一個選單看起。拿改約、查車籍、洗車加購和打烊對帳等七個問題來問。",
       "coverImage": "/og-image.webp",
       "featured": true,
       "url": "/articles/auto-detailing-system-checklist/"
@@ -32,17 +32,17 @@
       "type": "news",
       "slug": "hando-content-center-launch",
       "status": "published",
-      "title": "Hando 官網新增汽美專區與最新消息",
-      "summary": "Hando 官網新增汽美專區與最新消息，將持續整理汽車美容、鍍膜、洗車與保養維修門市的營運與系統導入資訊。",
+      "title": "汽美專區上線：從洗車預約到交車，一篇篇看",
+      "summary": "想找店裡用得到的做法，從「汽美專區」開始；想知道 Hando 官網和服務有什麼變動，就看「最新消息」。",
       "tags": [
         "Hando 最新消息",
         "官網更新"
       ],
       "author": "Hando 團隊",
       "publishedAt": "2026-07-19",
-      "updatedAt": "2026-07-19",
-      "seoTitle": "Hando 官網新增汽美專區與最新消息｜Hando 神美",
-      "seoDescription": "Hando 神美官網新增汽美專區與最新消息，持續整理汽車美容、鍍膜、洗車與保養維修門市的營運與系統導入資訊。",
+      "updatedAt": "2026-12-01",
+      "seoTitle": "汽美專區上線：從洗車預約到交車，一篇篇看｜Hando 神美",
+      "seoDescription": "Hando 官網新增兩個入口：汽美專區分享排預約、查車籍和對帳的做法，最新消息讓您看看最近有哪些更新。",
       "coverImage": "/og-image.webp",
       "featured": true,
       "url": "/news/hando-content-center-launch/"

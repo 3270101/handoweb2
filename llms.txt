@@ -7,8 +7,8 @@
 - [首頁](https://hando.tw/): 品牌、核心能力、系統畫面與聯絡表單
 - [完整功能](https://hando.tw/features/): 預約、車主與車輛 CRM、POS、庫存、員工與多店
 - [常見問題](https://hando.tw/faq/): 導入、資料轉移、預約整合與多店管理
-- [汽車美容管理系統選擇指南](https://hando.tw/guides/auto-detailing-management-system/): 中立、可執行的選型與導入清單
-- [關於 Hando](https://hando.tw/about/): 品牌、開發營運主體與聯絡方式
+- [汽車美容管理系統選擇指南](https://hando.tw/guides/auto-detailing-management-system/): 用改約、查施工紀錄與對帳來挑系統
+- [關於 Hando](https://hando.tw/about/): 開發團隊與官方聯絡方式
 - [詳細 AI 閱讀版](https://hando.tw/llms-full.txt): 完整品牌事實、功能與 FAQ
 
 ## Canonical facts

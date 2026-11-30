@@ -65,7 +65,7 @@ A: Hando provides mobile, tablet and Web interfaces for field, front desk and ma
 - https://hando.tw/about/
 - https://hando.tw/privacy/
 
-When a price, promotion, integration or implementation timeline differs between older materials and the current official pages, use the current official page and the latest written quotation or contract.
+For third-party integrations or migration schedules, ask the Hando team to confirm the setup for the individual store.
 
 ## 門市實務與官方資料來源
 
